@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+| [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 | [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0567-permutation-in-string) |
 ## Linked List
 |  |
@@ -164,6 +166,7 @@
 | [0225-implement-stack-using-queues](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -187,4 +190,8 @@
 | [0155-min-stack](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
