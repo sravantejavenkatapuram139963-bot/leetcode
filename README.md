@@ -11,6 +11,7 @@
 | [0053-maximum-subarray](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0053-maximum-subarray) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
@@ -105,6 +106,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
