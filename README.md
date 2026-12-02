@@ -127,6 +127,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
@@ -183,6 +184,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
@@ -217,6 +219,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0901-online-stock-span) |
@@ -224,4 +227,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0901-online-stock-span) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
