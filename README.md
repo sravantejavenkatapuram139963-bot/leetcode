@@ -12,6 +12,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
@@ -186,6 +187,7 @@
 | [0394-decode-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
@@ -221,6 +223,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0901-online-stock-span) |
 ## Data Stream
