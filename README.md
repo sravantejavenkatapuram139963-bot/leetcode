@@ -13,6 +13,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -37,8 +38,13 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
