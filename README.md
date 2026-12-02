@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
@@ -36,4 +37,8 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
