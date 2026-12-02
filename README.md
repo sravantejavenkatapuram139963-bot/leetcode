@@ -29,6 +29,7 @@
 | [0002-add-two-numbers](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0141-linked-list-cycle) |
+| [0203-remove-linked-list-elements](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Math
@@ -42,6 +43,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0203-remove-linked-list-elements](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0206-reverse-linked-list) |
 ## Divide and Conquer
 |  |
