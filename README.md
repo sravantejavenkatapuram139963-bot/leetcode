@@ -16,6 +16,7 @@
 | [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Linked List
 |  |
@@ -65,6 +66,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
@@ -75,6 +77,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Trie
 |  |
