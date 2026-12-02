@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -24,6 +25,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
 | ------- |
@@ -51,6 +53,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0151-reverse-words-in-a-string) |
