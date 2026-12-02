@@ -13,6 +13,7 @@
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
@@ -177,6 +178,7 @@
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
@@ -206,4 +208,5 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
