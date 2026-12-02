@@ -39,6 +39,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0053-maximum-subarray) |
+| [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [0125-valid-palindrome](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
@@ -64,6 +66,7 @@
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 ## Queue
 |  |
