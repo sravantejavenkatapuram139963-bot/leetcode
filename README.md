@@ -134,6 +134,7 @@
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
+| [0856-score-of-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Queue
 |  |
@@ -192,12 +193,14 @@
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
+| [0856-score-of-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0020-valid-parentheses) |
+| [0856-score-of-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0856-score-of-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
