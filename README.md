@@ -125,6 +125,7 @@
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Queue
 |  |
 | ------- |
@@ -174,6 +175,7 @@
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
