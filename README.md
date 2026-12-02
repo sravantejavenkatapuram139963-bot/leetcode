@@ -102,6 +102,7 @@
 | [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
@@ -123,6 +124,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 ## Queue
 |  |
 | ------- |
@@ -159,6 +161,7 @@
 | ------- |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 ## Stack
 |  |
 | ------- |
@@ -170,6 +173,7 @@
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
 | ------- |
