@@ -124,6 +124,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting
 |  |
@@ -161,6 +162,7 @@
 | [0143-reorder-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
 |  |
@@ -184,4 +186,5 @@
 | ------- |
 | [0155-min-stack](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
