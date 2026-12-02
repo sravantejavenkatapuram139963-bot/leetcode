@@ -26,6 +26,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
+| [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 ## Recursion
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 ## Queue
 |  |
 | ------- |
@@ -91,4 +93,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
