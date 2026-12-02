@@ -18,6 +18,7 @@
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -71,6 +72,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
+| [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 ## Queue
 |  |
 | ------- |
@@ -112,4 +114,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0020-valid-parentheses) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
