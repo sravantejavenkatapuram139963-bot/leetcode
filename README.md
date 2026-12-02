@@ -14,6 +14,7 @@
 | [0001-two-sum](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -51,4 +52,13 @@
 | [0125-valid-palindrome](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
