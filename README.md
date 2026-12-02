@@ -12,6 +12,7 @@
 | [0066-plus-one](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
@@ -28,6 +29,7 @@
 | [0049-group-anagrams](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
@@ -81,6 +83,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -92,6 +95,7 @@
 | [0049-group-anagrams](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
 ## Two Pointers
@@ -153,6 +157,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Trie
@@ -247,4 +252,8 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0402-remove-k-digits) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
