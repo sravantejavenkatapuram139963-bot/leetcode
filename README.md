@@ -14,6 +14,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0503-next-greater-element-ii) |
@@ -32,6 +33,7 @@
 | [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -66,6 +68,7 @@
 | [0013-roman-to-integer](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0415-add-strings) |
 ## Recursion
 |  |
@@ -98,6 +101,7 @@
 | [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -256,4 +260,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
