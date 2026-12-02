@@ -16,6 +16,7 @@
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0739-daily-temperatures) |
+| [0946-validate-stack-sequences](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0946-validate-stack-sequences) |
 ## Hash Table
 |  |
 | ------- |
@@ -174,6 +175,7 @@
 | [0682-baseball-game](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
+| [0946-validate-stack-sequences](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0946-validate-stack-sequences) |
 ## Stack
 |  |
 | ------- |
@@ -195,6 +197,7 @@
 | [0844-backspace-string-compare](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0901-online-stock-span) |
+| [0946-validate-stack-sequences](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/0946-validate-stack-sequences) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sravantejavenkatapuram139963-bot/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
